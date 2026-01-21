@@ -1,0 +1,19 @@
+name: AntiProxy
+version: 1.0
+main: me.dw1e.antiproxy.AntiProxy
+api-version: 1.13
+
+commands:
+  antiproxy:
+    description: "本插件的基础指令"
+
+permissions:
+  antiproxy.bypass:
+    description: "允许绕过本插件的检查"
+    default: op
+  antiproxy.notify:
+    description: "在玩家被阻止进入服务器时会收到消息提醒"
+    default: op
+  antiproxy.command:
+    description: "允许使用本插件的所有指令"
+    default: op
